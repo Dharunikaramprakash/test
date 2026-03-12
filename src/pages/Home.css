@@ -1,0 +1,34 @@
+.home{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.about{
+    margin-top: 20px;
+   background-color: antiquewhite;
+    border-radius: 5px;
+    color: blue;
+    border: none;
+    
+}
+
+.about:hover{
+    background-color: aquamarine;
+}
+
+
+h6{
+    
+    margin-top: 0%;
+}
+
+img{
+    width: 100%;
+   
+}
+.home h1{
+    font-size: 60px;
+}

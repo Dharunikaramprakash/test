@@ -1,0 +1,46 @@
+body{
+    width: 95%;
+    margin:0 auto
+}
+.head{
+    display: flex;
+      justify-content: space-between;
+  align-items: center;
+}
+
+.box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin-bottom: 20px;
+  
+}
+
+.box1{
+      border:1px solid black;
+      padding: 20px;
+}
+
+.head1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.head1 h6{
+    margin-top: 0%;
+}
+
+.about img{
+    height: 100px;
+    width: 300px;
+}
+.three{
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    
+    border-top: 1px solid black;
+   
+}

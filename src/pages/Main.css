@@ -1,0 +1,30 @@
+.line {
+   
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.line img{
+     height: 400px;
+    width: 300px;
+}
+.main{
+   
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.main img{
+    height: 300px;
+    width: 400px;
+    margin-left: 30px;
+}
+
+.image{
+    margin-top: 60px;
+}
